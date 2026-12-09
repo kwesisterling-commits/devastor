@@ -1,15 +1,33 @@
 body{
     background-color:black;
+    
 }
 div{
     color:#47f041;
    font-family: "Redaction 50", serif;
 }
 h1{
-    align-items:right;
     height:80px;
+
 }
-img{
-    color:azure;
+#img{
+    
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;     
+  height: 46vh;           
+
+}
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-end;
+    align-items:center;
+     height: 10;
+}
+
+li {
+    margin: 10px 20px;
+    padding: 50px;
 
 }
