@@ -1,5 +1,6 @@
 body{
-    background-color:black;
+    background-color: rgb(103, 84, 103);
+    color:#47f041
     
 }
 div{
@@ -29,5 +30,19 @@ ul {
 li {
     margin: 10px 20px;
     padding: 50px;
+
+}
+#click {
+    background-color:greenyellow;
+    padding: 10px 25px;
+}
+
+a {
+    color:#47f041;
+}
+
+.shadow{
+    background-color:black;
+    color:#47f041;
 
 }
