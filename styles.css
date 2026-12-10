@@ -1,6 +1,8 @@
 body{
-    background-color: rgb(103, 84, 103);
+    background-color: black;
     color:#47f041
+    justify-content:row;
+
     
 }
 div{
@@ -37,12 +39,9 @@ li {
     padding: 10px 25px;
 }
 
-a {
-    color:#47f041;
-}
-
 .shadow{
-    background-color:black;
-    color:#47f041;
-
+    background-color:purple;
+    color:#8c8227;
+ broder-color:
 }
+
